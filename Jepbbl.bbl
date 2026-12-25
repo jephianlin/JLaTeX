@@ -904,13 +904,18 @@ C.~Jeffries, V.~Klee, and P.~{\noopsort{Driessche}}{van den Driessche}.
 \newblock When is a matrix sign stable?
 \newblock {\em Canad.\ J.\ Math.}, 29:315--326, 1977.
 
-\bibitem{JL99}
+\bibitem{JLD99}
 C.~R. Johnson and A.~{\noopsort{Leal}}{Leal Duarte}.
 \newblock The maximum multiplicity of an eigenvalue in a matrix whose graph is
   a tree.
 \newblock {\em Linear Multilinear Algebra}, 46:139--144, 1999.
 
-\bibitem{JLS}
+\bibitem{JLDS03}
+C.~R. Johnson, A.~{\noopsort{Leal}}{Leal Duarte}, and C.~M. Saiago.
+\newblock The {P}arter--{W}iener {T}heorem: {R}efinement and {G}eneralization.
+\newblock {\em SIAM J.\ Matrix Anal.\ Appl.}, 25:352--361, 2003.
+
+\bibitem{JLDS09}
 C.~R. Johnson, R.~Loewy, and P.~A. Smith.
 \newblock The graphs for which the maximum multiplicity of an eigenvalue is
   two.
@@ -1160,10 +1165,21 @@ B.~Osting.
 \newblock Extremal graph realizations and graph {L}aplacian eigenvalues.
 \newblock {\em SIAM J.\ Discrete Math.}, 37:1630--1644, 2023.
 
+\bibitem{Parter60}
+S.~Parter.
+\newblock On the eigenvalues and eigenvectors of a class of matrices.
+\newblock {\em Journal of the Society for Industrial and Applied Mathematics},
+  8:376--388, 1960.
+
 \bibitem{PSL90}
 A.~Pothen, H.~D. Simon, and K.-P. Liou.
 \newblock Partitioning sparse matrices with eigenvectors of graphs.
 \newblock {\em SIAM J.\ Matrix Anal.\ Appl.}, 11:430--452, 1990.
+
+\bibitem{Powers88}
+D.~L. Powers.
+\newblock Graph partitioning by eigenvectors.
+\newblock {\em Linear Algebra Appl.}, 101:121--133, 1988.
 
 \bibitem{QR65}
 J.~Quirk and R.~Ruppert.
@@ -1265,6 +1281,12 @@ M.~Valencia-Pabon and J.-C. Vera.
 U.~von Luxburg.
 \newblock A tutorial on spectral clustering.
 \newblock {\em Stat.\ Comput.}, 17:395--416, 2007.
+
+\bibitem{Wiener84}
+G.~Wiener.
+\newblock Spectral multiplicity and splitting results for a class of
+  qualitative matrices.
+\newblock {\em Linear Algebra Appl.}, 61:15--29, 1984.
 
 \bibitem{Winkler83}
 P.~M. Winkler.
